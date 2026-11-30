@@ -1,7 +1,7 @@
 {
-  "frontier": "2026/06/01",
-  "frontier_note": "Backlog is drained older than this. Pre-March is 33 human conversations plus 2 self-sent notes - nothing archivable there. Frontier held on 2026-08-29: the June window (2026/06/01-2026/07/01) had 11 threads and all 11 were archivable, so it does not advance yet.",
-  "inbox_count": 143,
+  "frontier": "2026/10/01",
+  "frontier_note": "Backlog is drained older than this. Advanced on 2026-11-30: the June window (2026/06/01-2026/07/01) returned zero inbox threads, as did July. A single in:inbox before:2026/10/01 returns 2 threads and both are keepers (Pan After $32, Simple Online Doctor reorder), so there is no backlog left to work. 2026/10/01 is the first month where inbox mail actually exists.",
+  "inbox_count": 24,
   "runs": [
     {
       "date": "2026-08-29",
@@ -9,6 +9,13 @@
       "inbox_count": 143,
       "backlog_window": "2026/06/01-2026/07/01",
       "note": "First recorded run. Inbox 245 -> 143. Newest-first through 23 Aug plus the June window. 11 threads left from the sweep: 2 people waiting, 4 open actions, 5 trips ahead."
+    },
+    {
+      "date": "2026-11-30",
+      "archived": 38,
+      "inbox_count": 24,
+      "backlog_window": "2026/06/01-2026/07/01",
+      "note": "First run since 29 Aug. Inbox 62 -> 24; Miles had cleared ~81 himself in between. Whole inbox read (under the 80 cap). June and July windows both empty, frontier advanced to 2026/10/01. 24 left: 3 people waiting, 15 open actions, 6 threads the connector withholds as Anthropic account mail and no run can read. Note for future runs: a bare in:inbox query truncates at 50 with no nextPageToken, and resultCountEstimate read 79 against a true 62."
     }
   ]
 }
