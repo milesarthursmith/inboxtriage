@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inbox brief — Tue 1 Dec 2026</title>
+<style>
+  :root{
+    --bg:#f6f5f2; --card:#fff; --ink:#1a1a18; --mute:#6b6b63;
+    --line:#e2e0da; --hot:#b4281e; --warm:#a86a12; --cool:#2f5d8a; --ok:#3d7a4e;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+    padding:16px;-webkit-text-size-adjust:100%}
+  .wrap{max-width:640px;margin:0 auto}
+  header{padding:4px 0 18px}
+  h1{margin:0;font-size:21px;letter-spacing:-.2px}
+  .sub{color:var(--mute);font-size:13px;margin-top:4px}
+  .stats{display:flex;gap:8px;margin:14px 0 22px;flex-wrap:wrap}
+  .stat{flex:1 1 90px;background:var(--card);border:1px solid var(--line);
+    border-radius:10px;padding:10px 12px}
+  .stat b{display:block;font-size:22px;line-height:1.1}
+  .stat span{font-size:11px;color:var(--mute);text-transform:uppercase;letter-spacing:.06em}
+  h2{font-size:12px;text-transform:uppercase;letter-spacing:.09em;color:var(--mute);
+    margin:28px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+  .item{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--line);
+    border-radius:8px;padding:12px 14px;margin-bottom:10px}
+  .item.hot{border-left-color:var(--hot)}
+  .item.warm{border-left-color:var(--warm)}
+  .item.cool{border-left-color:var(--cool)}
+  .who{font-weight:600;font-size:15px}
+  .when{float:right;font-size:11px;color:var(--mute);font-weight:400;padding-left:8px}
+  .what{font-size:14px;color:#3d3d38;margin-top:5px}
+  .tag{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.06em;
+    text-transform:uppercase;padding:2px 6px;border-radius:4px;margin-bottom:6px}
+  .t-today{background:#fbe6e4;color:var(--hot)}
+  .t-over{background:#fbe6e4;color:var(--hot)}
+  .t-soon{background:#fbf0dc;color:var(--warm)}
+  .t-ahead{background:#e6eef6;color:var(--cool)}
+  details{margin-top:8px}
+  summary{cursor:pointer;font-size:13px;color:var(--cool);font-weight:600}
+  .draft{background:#fafaf7;border:1px dashed var(--line);border-radius:6px;
+    padding:10px 12px;margin-top:8px;font-size:13.5px;white-space:pre-wrap;
+    font-family:ui-monospace,SFMono-Regular,Menlo,monospace;line-height:1.45}
+  .alert{background:#fbe6e4;border:1px solid #f0c4bf;border-radius:8px;
+    padding:12px 14px;margin-bottom:18px;font-size:14px}
+  .alert b{color:var(--hot)}
+  ul.bulk{list-style:none;padding:0;margin:0}
+  ul.bulk li{background:var(--card);border:1px solid var(--line);border-radius:6px;
+    padding:9px 12px;margin-bottom:6px;font-size:13.5px}
+  ul.bulk li i{color:var(--mute);font-style:normal}
+  .why{color:var(--mute);font-size:12.5px;display:block;margin-top:3px}
+  code{background:#eeede8;padding:1px 5px;border-radius:4px;font-size:12.5px}
+  footer{color:var(--mute);font-size:12px;margin:28px 0 8px;line-height:1.6}
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#17171a; --card:#202024; --ink:#ececea; --mute:#9a9a94;
+      --line:#32323a; --hot:#ff8a7e; --warm:#e0ab52; --cool:#86b4e0; --ok:#7cc08f;
+    }
+    :root:not([data-theme="light"]) .what{color:#c9c9c4}
+    :root:not([data-theme="light"]) .t-today,
+    :root:not([data-theme="light"]) .t-over{background:#3d2220}
+    :root:not([data-theme="light"]) .t-soon{background:#3a2f1a}
+    :root:not([data-theme="light"]) .t-ahead{background:#1e2c3a}
+    :root:not([data-theme="light"]) .alert{background:#3d2220;border-color:#5c332e}
+    :root:not([data-theme="light"]) .draft{background:#1a1a1d}
+    :root:not([data-theme="light"]) code{background:#2b2b31}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>Inbox brief</h1>
+  <div class="sub">Tuesday 1 December 2026 · 45 threads in, 19 archived, 26 left</div>
+</header>
+
+<div class="stats">
+  <div class="stat"><b>3</b><span>Waiting on you</span></div>
+  <div class="stat"><b>16</b><span>Open actions</span></div>
+  <div class="stat"><b>7</b><span>Unreadable</span></div>
+</div>
+
+<div class="alert">
+  <b>Two things close today or tomorrow.</b> Google Workspace suspends every
+  humanstuff.ai service <b>tomorrow, 2 Dec</b> unless the failed payment is fixed.
+  And if you can't make the AI Ops party tomorrow night, the RSVP has to change
+  to "Not Going" on Luma <b>before the end of today</b> to get refunded.
+</div>
+
+<h2>Waiting on you</h2>
+
+<div class="item hot">
+  <span class="when">20 Nov · 2 unread</span>
+  <div class="who">Anita Gibbs — logo dev</div>
+  <div class="what">She's posted new logo options and found a studio reference
+  (cc-creativestudio.com) using Montserrat. Last two messages are hers; you last
+  replied 16 Nov.</div>
+  <details><summary>Draft reply</summary>
+<div class="draft">Hi Anita,
+
+Sorry for the slow reply. Just gone through the new options — the
+cc-creativestudio reference is a good find, and Montserrat sitting next to
+Manrope/Fraunces makes sense to me.
+
+Can you push the monogram a bit further on the direction we landed on, and
+I'll get Mitch to look at it with me? If we end up wanting Stalysta I'm happy
+to buy the licence.
+
+Free for a call this week if it's easier than email.
+
+Miles</div>
+  </details>
+</div>
+
+<div class="item hot">
+  <span class="when">30 Nov · chased 4×</span>
+  <div class="who">India Norris, Altis — paid expert call</div>
+  <div class="what">You said "can we please do next Friday?" on 19 Nov. She never
+  sent an invite, just kept resending a screener link, and has now followed up
+  four times. Last one yesterday.</div>
+  <details><summary>Draft reply</summary>
+<div class="draft">Hi India,
+
+Happy to still do this, but I'd rather do the call than the screener. Could you
+send a calendar invite for Friday 4 December, any time after 9am AEDT? If that
+doesn't suit, send two or three slots and I'll pick one.
+
+Thanks,
+Miles</div>
+  </details>
+  <span class="why">Heads up: the screener link is on <code>altis-vet.vercel.app</code>,
+  not an altis.vc domain, and the first mail came from altisventure.com before
+  switching to altis.vc. Probably just a scrappy startup, but I'd do the live
+  call rather than hand details to that form.</span>
+</div>
+
+<div class="item hot">
+  <span class="when">30 Sep · 9 weeks</span>
+  <div class="who">Alex at Pan After — Telephone Wire placemat + coaster</div>
+  <div class="what">You collected the set, said you'd call to pay the next day,
+  and then went quiet. Her last message is a friendly nudge from 30 Sep. Still
+  unpaid as far as this thread knows.</div>
+  <details><summary>Draft reply</summary>
+<div class="draft">Hi Alex,
+
+Very sorry — this got away from me completely. I'll call the shop today to
+settle up for the placemat and coaster.
+
+Thanks for holding them for me, and apologies again for the delay.
+
+Miles</div>
+  </details>
+</div>
+
+<h2>Open actions — closing now</h2>
+
+<div class="item hot">
+  <span class="tag t-today">Tomorrow</span>
+  <span class="when">2 Nov</span>
+  <div class="who">Google Workspace — payment failure, humanstuff.ai</div>
+  <div class="what">The last payment failed. <b>All services for all users suspend
+  on 2 December.</b> Fix the card in the Admin console under Billing, or add a
+  new payment method.</div>
+</div>
+
+<div class="item hot">
+  <span class="tag t-today">Ends today</span>
+  <span class="when">30 Nov</span>
+  <div class="who">AI Ops end-of-year party — Wed 2 Dec</div>
+  <div class="what">6pm–9pm at The Emerald Peacock, 233 Lonsdale St, Level 1.
+  Sold out, 80 people, bar tab on, bring your Luma QR. If you <i>can't</i> go,
+  change your RSVP to "Not Going" before end of today so they can refund you and
+  release the spot.</div>
+</div>
+
+<h2>Open actions — overdue</h2>
+
+<div class="item hot">
+  <span class="tag t-over">8 days late</span>
+  <span class="when">26 Oct</span>
+  <div class="who">ATO 2026 Notice of Assessment — $6,464.70</div>
+  <div class="what">Via Alex Scott at Clarke &amp; Brownrigg. Was payable by
+  23 November. Matches their estimate, so no surprise in the amount — it just
+  needs paying.</div>
+  <span class="why">Worth knowing: on the companion "Statement of Account" thread
+  you asked Alex whether $2,828.71 was money coming <i>to</i> you, chased on
+  5 Nov, and he still hasn't answered. That thread is already out of your inbox.</span>
+</div>
+
+<div class="item hot">
+  <span class="tag t-over">5 weeks late</span>
+  <span class="when">15 Nov</span>
+  <div class="who">Clarke &amp; Brownrigg — two bills, $1,334.00 total</div>
+  <div class="what">INV-39800 for $676.85 and INV-39801 for $657.14, both due
+  26 October. Their accounting fees, separate from the ATO amount above.</div>
+</div>
+
+<div class="item hot">
+  <span class="tag t-over">Suspended</span>
+  <span class="when">1 Nov</span>
+  <div class="who">Linkt — account suspended, $10.78</div>
+  <div class="what">Account 7283321802. Small amount, but the account is already
+  suspended and they warn about per-invoice fees and debt collection. Also worth
+  checking why auto-pay failed — this is the second suspension this year.</div>
+</div>
+
+<div class="item warm">
+  <span class="tag t-soon">Mailboxes down</span>
+  <span class="when">28 Nov</span>
+  <div class="who">Hostinger — business email expired, humanstuff.ai</div>
+  <div class="what">The Starter Business Email plan lapsed on 28 Nov, so those
+  mailboxes can't send or receive, and they warn email data may be lost if it
+  isn't renewed soon. US$19.08 for a year.</div>
+  <span class="why">Second humanstuff.ai service to fall over in a month — the
+  Google Workspace one above is the other. Might be one dead card behind both.</span>
+</div>
+
+<h2>Open actions — ahead</h2>
+
+<div class="item warm">
+  <span class="tag t-soon">Due 8 Dec</span>
+  <div class="who">ENGIE electricity — $73.18</div>
+  <div class="what">Bill period 18 Oct – 17 Nov, account 70460933. Auto-deducts on
+  the due date if direct debit is still set up.</div>
+</div>
+
+<div class="item warm">
+  <span class="tag t-soon">Do today-ish</span>
+  <div class="who">OpenRouter — GMI Cloud breach, rotate keys</div>
+  <div class="what">An attacker read request data at GMI Cloud between 18 Oct and
+  18 Nov and specifically searched prompts for credentials. Your account sent 186
+  requests on 18 Oct alone. Rotate anything — keys, tokens, signed URLs — that
+  you may have pasted into a prompt in that window, most privileged first.</div>
+</div>
+
+<div class="item cool">
+  <span class="tag t-ahead">No deadline</span>
+  <div class="who">RACV Insurance — $16.94 refund owed to you</div>
+  <div class="what">They used the wrong No Claim Bonus on policy HOM771348540.
+  Go to racv.com.au/remediation and click "Request payment" to give bank details.
+  If you never claim it, the money goes to a state revenue agency.</div>
+</div>
+
+<div class="item cool">
+  <span class="tag t-ahead">No deadline</span>
+  <div class="who">Wise — confirm tax residency</div>
+  <div class="what">CRS compliance: they want your tax residency and TFN. A form,
+  no stated cut-off, but these usually end in a frozen account if ignored.</div>
+</div>
+
+<div class="item cool">
+  <span class="tag t-ahead">From 3 Feb</span>
+  <div class="who">People First Bank — repayments up</div>
+  <div class="what">Variable rate rose 0.25% to 6.49% from 17 Nov. New minimum is
+  <b>$4,251.14</b> from the account ending 0796, first charged 3 February 2027.
+  If your scheduled payment is already at or above that, nothing to do.</div>
+</div>
+
+<div class="item cool">
+  <span class="tag t-ahead">22 Dec</span>
+  <div class="who">Criterion Hotel Gundagai — 1 night</div>
+  <div class="what">Check-in Tue 22 Dec 14:00–20:00, out Wed 23 Dec. AUD 105, paid
+  at the property. Free cancellation until 22 Dec 14:00. Confirmation 5071693504,
+  PIN 8950.</div>
+</div>
+
+<div class="item cool">
+  <span class="tag t-ahead">Open</span>
+  <div class="who">My Mac Flinders St — iPhone ready for collection</div>
+  <div class="what">Ticket S-411173, balance $0.00. Flagged 6 October, so it's been
+  sitting eight weeks. Left in because you haven't said you picked it up.</div>
+</div>
+
+<div class="item cool">
+  <span class="tag t-ahead">Open</span>
+  <div class="who">Simple Online Doctor — "ready to reorder?"</div>
+  <div class="what">Repeat-prescription prompt from 12 September. Kept because an
+  archived pharmacy reminder is a mistake this system has made before — but it's
+  11 weeks old now, so if it's stale, archive it yourself and I'll stop surfacing
+  it.</div>
+</div>
+
+<h2>Can't read these — 7 threads</h2>
+
+<div class="item warm">
+  <div class="what">Seven threads in your inbox return nothing at all through the
+  Gmail connection I use — no sender, no subject, not even a date. Gmail withholds
+  content it flags as spam, confidential, encrypted or suspicious, and these are
+  being withheld from me. The rule here is read it or leave it, so all seven stay
+  put. By their IDs they arrived around 11 Nov (four of them), 16–17 Nov, 25 Nov
+  and 30 Nov.
+  <br><br>
+  <b>I can't clear these and never will.</b> Two minutes in Gmail sorting them
+  would stop them accumulating in the inbox forever. Thread IDs are in
+  <code>runs/2026-12-01.md</code> if you want to open them directly.</div>
+</div>
+
+<h2>Archived — 19</h2>
+
+<ul class="bulk">
+  <li>ChatGPT Plus "will not renew"
+    <span class="why">Ends 6 Dec. Confirms your own cancellation — renewing is optional, nothing to do.</span></li>
+  <li>O'Reilly $199/year offer
+    <span class="why">Expires 3 Dec. A marketing offer, not something you owe.</span></li>
+  <li>Airtasker December $10 voucher — code <code>APBC-YURH</code>
+    <span class="why">Expires end of December, no minimum spend. Code kept here in case you want it.</span></li>
+  <li>Google Calendar — Workout / Commute, today 9–11am
+    <span class="why">Your own recurring block, attendance optional. The calendar reminds you, not the inbox.</span></li>
+  <li>Google security alert — "You allowed Muse access" (×2)
+    <span class="why">You allowed it.</span></li>
+  <li>Cartesia signup trio: OTP <code>206832</code>, Google data share, GitHub OAuth grant
+    <span class="why">All three landed in the same minute as your own signup. Code used, nothing to do.</span></li>
+  <li>Gertrude St Yoga — Yin + Live Harp confirmation
+    <span class="why">Class was 7pm last night. Past.</span></li>
+  <li>Aegean Black Friday · A1 Pro 33% off
+    <span class="why">Both offers closed 30 Nov.</span></li>
+  <li>LinkedIn digest — <b>Asher Chua</b>, 3 unread messages
+    <span class="why">The messages live in LinkedIn. Naming him so you know who's waiting there.</span></li>
+  <li>GitHub — 100% of Actions storage used
+    <span class="why">Resets 1 Jan 2027. Nothing to do.</span></li>
+  <li>Exa — rate limit raised to 50 QPS
+    <span class="why">"No action needed." Terms and pricing unchanged.</span></li>
+  <li>SAS Cyber Monday · Mobbin Monday Drop · Yard Sale Pizza Christmas · Fresha trial · Trustpilot review request for pushys.com.au
+    <span class="why">Marketing, 5 threads.</span></li>
+</ul>
+
+<footer>
+  Everything archived is still in All Mail, one search away — this list is the
+  recovery index.<br>
+  Backlog: the June window came back empty, so the frontier moved to 1 Oct 2026.
+  The backlog is drained.<br>
+  Previous run 29 Aug left 143 threads; you cleared most of those yourself. 26 left now.
+</footer>
+
+</div>
+</body>
+</html>

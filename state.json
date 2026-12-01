@@ -1,7 +1,9 @@
 {
-  "frontier": "2026/06/01",
-  "frontier_note": "Backlog is drained older than this. Pre-March is 33 human conversations plus 2 self-sent notes - nothing archivable there. Frontier held on 2026-08-29: the June window (2026/06/01-2026/07/01) had 11 threads and all 11 were archivable, so it does not advance yet.",
-  "inbox_count": 143,
+  "frontier": "2026/10/01",
+  "frontier_note": "Backlog is drained older than this. Advanced from 2026/06/01 on 2026-12-01: the June window (2026/06/01-2026/07/01) returned zero threads, and `in:inbox before:2026/10/01` returned only 2 threads (Pan After, Simple Online Doctor), both reviewed that run and both left as live. Stepping one window at a time would have spent three runs on empty windows, so it moved to the verified edge of the drained region. Pre-March was 33 human conversations plus 2 self-sent notes - nothing archivable there.",
+  "inbox_count": 26,
+  "unreadable_threads": 7,
+  "unreadable_note": "7 of the 26 threads left in the inbox return `messages: []` from get_thread in every format, so this task cannot read them and RULES fact 2 forbids archiving them. They are counted in inbox_count. IDs are in runs/2026-12-01.md. They also make `resultCountEstimate` and plain search listings under-return: count the inbox with THREAD_VIEW_IDS_ONLY.",
   "runs": [
     {
       "date": "2026-08-29",
@@ -9,6 +11,13 @@
       "inbox_count": 143,
       "backlog_window": "2026/06/01-2026/07/01",
       "note": "First recorded run. Inbox 245 -> 143. Newest-first through 23 Aug plus the June window. 11 threads left from the sweep: 2 people waiting, 4 open actions, 5 trips ahead."
+    },
+    {
+      "date": "2026-12-01",
+      "archived": 19,
+      "inbox_count": 26,
+      "backlog_window": "2026/06/01-2026/07/01",
+      "note": "First run since 29 Aug; Miles cleared most of the 143 himself in between, so the inbox held 45 at the start. Read all 45, archived 19. June window returned zero threads, so the frontier advanced. 26 left: 19 live (3 people waiting, 5 overdue bills, 2 humanstuff.ai service failures, 1 key rotation, rest dated actions ahead) plus 7 threads the Gmail connector will not let this task read."
     }
   ]
 }
