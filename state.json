@@ -1,7 +1,7 @@
 {
-  "frontier": "2026/06/01",
-  "frontier_note": "Backlog is drained older than this. Pre-March is 33 human conversations plus 2 self-sent notes - nothing archivable there. Frontier held on 2026-08-29: the June window (2026/06/01-2026/07/01) had 11 threads and all 11 were archivable, so it does not advance yet.",
-  "inbox_count": 143,
+  "frontier": "2026/11/01",
+  "frontier_note": "Backlog is drained older than this. The June window (2026/06/01-2026/07/01) came back empty on 2026-12-02, so the frontier advanced from 2026/06/01. Nothing in the inbox older than 2026/11/01 is archivable: the only threads left below it are deliberate keepers - Pan After (person waiting, $32), the Simple Online Doctor reorder reminder (fixture 3), the ATO assessment (overdue), the Freshworks invoice ($3,000 unpaid) and the My Mac pickup (fixture 8). Backlog windows have no work left to do; the job is now the current month.",
+  "inbox_count": 30,
   "runs": [
     {
       "date": "2026-08-29",
@@ -9,6 +9,13 @@
       "inbox_count": 143,
       "backlog_window": "2026/06/01-2026/07/01",
       "note": "First recorded run. Inbox 245 -> 143. Newest-first through 23 Aug plus the June window. 11 threads left from the sweep: 2 people waiting, 4 open actions, 5 trips ahead."
+    },
+    {
+      "date": "2026-12-02",
+      "archived": 21,
+      "inbox_count": 30,
+      "backlog_window": "2026/06/01-2026/07/01 (empty)",
+      "note": "First run since 2026-08-29; three months unattended, so not a weekday-cadence data point. Read the whole inbox, 51 threads. Inbox 143 -> 30, but most of that drop was Miles clearing it himself: all 11 threads the 29 Aug run left are gone, and none of the 102 it archived came back. 8 threads return no content from the Gmail API at any messageFormat and were left unread per fact 2. Live today: Google Workspace suspension for humanstuff.ai, AI Ops party tonight, Bright Data token 4 Dec; overdue: ATO $6,464.70, two Clarke & Brownrigg bills, Linkt $10.78."
     }
   ]
 }
