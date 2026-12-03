@@ -1,7 +1,8 @@
 {
-  "frontier": "2026/06/01",
-  "frontier_note": "Backlog is drained older than this. Pre-March is 33 human conversations plus 2 self-sent notes - nothing archivable there. Frontier held on 2026-08-29: the June window (2026/06/01-2026/07/01) had 11 threads and all 11 were archivable, so it does not advance yet.",
-  "inbox_count": 143,
+  "frontier": "2026/08/19",
+  "frontier_note": "Advanced from 2026/06/01 on 2026-12-03: the June window (2026/06/01-2026/07/01) came back empty, and so did everything older - `in:inbox before:2026/08/19` returns nothing. The backlog is fully drained; the oldest inbox thread is 19 Aug 2026. At 29 threads the whole inbox fits inside the 80-thread read cap, so runs now read all of it and backlog windows are no longer needed. Reinstate one only if the inbox grows past 80.",
+  "inbox_count": 29,
+  "inbox_count_note": "29 threads, of which 9 are unreadable via the API (get_thread returns no messages - Gmail filters spam/encrypted/confidential/suspicious mail before the tool sees it) and are held under RULES.md fact 2. Only 20 are triageable. Judge the trend on the 20.",
   "runs": [
     {
       "date": "2026-08-29",
@@ -9,6 +10,13 @@
       "inbox_count": 143,
       "backlog_window": "2026/06/01-2026/07/01",
       "note": "First recorded run. Inbox 245 -> 143. Newest-first through 23 Aug plus the June window. 11 threads left from the sweep: 2 people waiting, 4 open actions, 5 trips ahead."
+    },
+    {
+      "date": "2026-12-03",
+      "archived": 26,
+      "inbox_count": 29,
+      "backlog_window": "none - whole inbox read (55 threads)",
+      "note": "No run between 29 Aug and 3 Dec, so most of the 143 -> 29 fall is Miles clearing by hand; 26 of the 114 are this run. Read the entire inbox. Left 29: 3 people waiting, 17 open actions, 9 unreadable. Frontier advanced to 2026/08/19 - backlog drained. $8,469 found overdue (ATO $6,464.70, Clarke & Brownrigg $1,333.99, Linkt $10.78) plus a Bright Data token expiring 4 Dec; notification sent. resultCountEstimate wrong again (73 vs 55) and unpaginated in:inbox returned 50 ids with no nextPageToken - count via summed date windows."
     }
   ]
 }
