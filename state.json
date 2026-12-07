@@ -1,7 +1,8 @@
 {
   "frontier": "2026/07/01",
-  "frontier_note": "Backlog is drained older than this. Pre-March is 33 human conversations plus 2 self-sent notes - nothing archivable there. Advanced on 2026-11-27: the June window (2026/06/01-2026/07/01) returned zero inbox threads, so it came back with nothing archivable. Only 5 inbox threads now predate 2026/11/01 and all 5 are live actions named in runs/2026-11-27.md - there is effectively no backlog left to drain.",
-  "inbox_count": 25,
+  "frontier_note": "Backlog is drained older than this. Pre-March is 33 human conversations plus 2 self-sent notes - nothing archivable there. Advanced on 2026-12-04: the June window (2026/06/01-2026/07/01) returned zero inbox threads, so nothing archivable came back and the frontier moves to July. The whole inbox is now newer than 2026-09-12 apart from two threads, so the backlog window may stop being the binding constraint.",
+  "inbox_count": 31,
+  "inbox_count_note": "Count obtained by paginating in:inbox with THREAD_VIEW_IDS_ONLY. Do not count with THREAD_VIEW_SUMMARY: on 2026-12-04 it returned 37 of 46 threads, silently omitting 9. Nine of the 31 remaining threads cannot be read through the API at all (get_thread returns no messages), so they can never be archived by this task and act as a floor on inbox_count.",
   "runs": [
     {
       "date": "2026-08-29",
@@ -11,11 +12,11 @@
       "note": "First recorded run. Inbox 245 -> 143. Newest-first through 23 Aug plus the June window. 11 threads left from the sweep: 2 people waiting, 4 open actions, 5 trips ahead."
     },
     {
-      "date": "2026-11-27",
-      "archived": 17,
-      "inbox_count": 25,
+      "date": "2026-12-04",
+      "archived": 15,
+      "inbox_count": 31,
       "backlog_window": "2026/06/01-2026/07/01",
-      "note": "Whole inbox read (40 threads, +2 arrived mid-run). Inbox 40 -> 25. 3 people waiting, 16 open actions, 6 threads Gmail will not return to the API at all (left untouched per RULES fact 2). June window empty so frontier advanced to 2026/07/01. No run logs exist for Sep/Oct/Nov so the 143 -> 40 drop since 2026-08-29 is not attributable to this task. Tooling: THREAD_VIEW_SUMMARY returned 34 of 40 inbox threads - enumerate with THREAD_VIEW_IDS_ONLY only."
+      "note": "First run since 29 Aug - a three-month gap, not a weekday cadence. Inbox was 46, not the 143 on record: Miles cleared ~100 threads himself in between, including all 11 left by the Aug sweep. Read the whole inbox (46, under the 80 cap). 31 left: 3 people waiting, 19 open actions, 9 unreadable. June backlog window empty, so the frontier advanced to 2026/07/01. No thread archived in the Aug run has come back."
     }
   ]
 }
