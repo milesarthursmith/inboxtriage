@@ -1,7 +1,8 @@
 {
-  "frontier": "2026/06/01",
-  "frontier_note": "Backlog is drained older than this. Pre-March is 33 human conversations plus 2 self-sent notes - nothing archivable there. Frontier held on 2026-08-29: the June window (2026/06/01-2026/07/01) had 11 threads and all 11 were archivable, so it does not advance yet.",
-  "inbox_count": 143,
+  "frontier": "2026/12/08",
+  "frontier_note": "Backlog is drained older than this. Advanced from 2026/06/01 on 2026-12-08: the June window (2026/06/01-2026/07/01) returned nothing, and so did `in:inbox before:2026/08/19` - the oldest thread in the inbox is now 19 Aug 2026. The whole inbox was 50 threads, under the 80-thread cap, so every window was inside the one newest-first read and there is no backlog left to step through. Set to the run date rather than nudged one month. If the inbox grows past 80 again the frontier becomes load-bearing once more; until then it should just track the run date.",
+  "inbox_count": 29,
+  "inbox_count_note": "9 of the 29 are threads the mail API counts but will not return content for (filtered as confidential/encrypted/suspicious). They cannot be read, so RULES fact 2 forbids archiving them. They are a floor on inbox_count that judgement cannot lower - see runs/2026-12-08.md.",
   "runs": [
     {
       "date": "2026-08-29",
@@ -9,6 +10,13 @@
       "inbox_count": 143,
       "backlog_window": "2026/06/01-2026/07/01",
       "note": "First recorded run. Inbox 245 -> 143. Newest-first through 23 Aug plus the June window. 11 threads left from the sweep: 2 people waiting, 4 open actions, 5 trips ahead."
+    },
+    {
+      "date": "2026-12-08",
+      "archived": 21,
+      "inbox_count": 29,
+      "backlog_window": "whole inbox (50 threads, under the 80 cap)",
+      "note": "First run since 29 Aug - no log for Sep/Oct/Nov, and inbox had already fallen 143 -> 50 unaccounted for. Inbox 50 -> 29. 20 readable threads left: 3 people waiting, 17 open actions. ATO $6,464.70 (due 23 Nov) and VicRoads rego $242.46 (due 6 Dec) are both overdue - notified. 9 further threads left only because their content could not be read. Frontier advanced to the run date; backlog fully drained."
     }
   ]
 }
