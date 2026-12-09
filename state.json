@@ -1,7 +1,7 @@
 {
-  "frontier": "2026/06/01",
-  "frontier_note": "Backlog is drained older than this. Pre-March is 33 human conversations plus 2 self-sent notes - nothing archivable there. Frontier held on 2026-08-29: the June window (2026/06/01-2026/07/01) had 11 threads and all 11 were archivable, so it does not advance yet.",
-  "inbox_count": 143,
+  "frontier": "2026/07/01",
+  "frontier_note": "Backlog is drained older than this. Advanced on 2026-12-09: the June window (2026/06/01-2026/07/01) returned zero inbox threads, i.e. nothing archivable, which is the condition to advance. The whole pre-September inbox is gone - `in:inbox before:2026/09/01` returns one thread - and Miles cleared most of it himself between runs, not this task. Next window to work: 2026/07/01-2026/08/01.",
+  "inbox_count": 30,
   "runs": [
     {
       "date": "2026-08-29",
@@ -9,6 +9,13 @@
       "inbox_count": 143,
       "backlog_window": "2026/06/01-2026/07/01",
       "note": "First recorded run. Inbox 245 -> 143. Newest-first through 23 Aug plus the June window. 11 threads left from the sweep: 2 people waiting, 4 open actions, 5 trips ahead."
+    },
+    {
+      "date": "2026-12-09",
+      "archived": 20,
+      "inbox_count": 30,
+      "backlog_window": "2026/06/01-2026/07/01",
+      "note": "First run in 14 weeks; the schedule did not fire between 2026-08-29 and today, so this is not a weekday delta. Inbox 50 -> 30, all 50 threads read (under the 80 cap). 9 of the 30 left are anthropic.com account emails the Gmail connector refuses to return in any format - unreadable, so left under RULES fact 2, and a standing floor on inbox_count that needs a CORRECTIONS line. Of the other 21, six are money overdue (~$7,975: ATO assessment $6,464.70, two Clarke & Brownrigg invoices $1,333.99, VicRoads rego $242.46 past due, Linkt $10.78). Notified on the rego. Nothing the 2026-08-29 run archived has come back."
     }
   ]
 }
