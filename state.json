@@ -1,7 +1,8 @@
 {
-  "frontier": "2026/06/01",
-  "frontier_note": "Backlog is drained older than this. Pre-March is 33 human conversations plus 2 self-sent notes - nothing archivable there. Frontier held on 2026-08-29: the June window (2026/06/01-2026/07/01) had 11 threads and all 11 were archivable, so it does not advance yet.",
-  "inbox_count": 143,
+  "frontier": "2026/09/01",
+  "frontier_note": "Backlog is drained older than this. Advanced from 2026/06/01 on 2026-12-11: the June window (2026/06/01-2026/07/01) returned zero threads, and `in:inbox before:2026/09/01` returned only one live thread (Pan After, unpaid), so the whole pre-September range is clear - Miles cleared it himself during the 104-day gap between runs. The inbox now fits inside one newest-first sweep, so the backlog window is redundant until it grows again.",
+  "inbox_count": 27,
+  "inbox_count_note": "17 readable threads plus 10 Anthropic account emails (sign-in links and codes) that search_threads and get_thread both refuse to return. Those 10 cannot be read or archived - no thread ID is ever exposed - so 10 is the current floor on this number until Miles clears them by hand.",
   "runs": [
     {
       "date": "2026-08-29",
@@ -9,6 +10,13 @@
       "inbox_count": 143,
       "backlog_window": "2026/06/01-2026/07/01",
       "note": "First recorded run. Inbox 245 -> 143. Newest-first through 23 Aug plus the June window. 11 threads left from the sweep: 2 people waiting, 4 open actions, 5 trips ahead."
+    },
+    {
+      "date": "2026-12-11",
+      "archived": 34,
+      "inbox_count": 27,
+      "backlog_window": "2026/06/01-2026/07/01 (empty)",
+      "note": "First run in 104 days. Inbox 61 -> 27. Whole inbox read newest-first, 51 threads, all readable ones opened. The 143 -> 61 fall happened without a run, so Miles cleared the tail himself; no flat-count alarm. 17 left: 3 people waiting, 14 open actions. Two overdue bills surfaced - ATO $6,464.70 (due 23 Nov) and VicRoads rego $242.46 (due 6 Dec, vehicle may become unregistered). Frontier advanced to 2026/09/01. Nothing archived by the previous run came back, so no wrong archive has a name attached."
     }
   ]
 }
