@@ -1,7 +1,8 @@
 {
-  "frontier": "2026/06/01",
-  "frontier_note": "Backlog is drained older than this. Pre-March is 33 human conversations plus 2 self-sent notes - nothing archivable there. Frontier held on 2026-08-29: the June window (2026/06/01-2026/07/01) had 11 threads and all 11 were archivable, so it does not advance yet.",
-  "inbox_count": 143,
+  "frontier": "2026/09/13",
+  "frontier_note": "Backlog is drained older than this. Advanced from 2026/06/01 on 2026-12-14: the June window (2026/06/01-2026/07/01) returned zero inbox threads, and `in:inbox before:2026/09/13` returned only two, both deliberate keeps (Simple Online Doctor reorder, protected by fixture 3; Pan After, a person waiting with $32 outstanding). The pre-March set described in the August note is gone from the inbox - Miles appears to have cleared it himself between runs.",
+  "inbox_count": 30,
+  "inbox_count_note": "30 threads, of which 13 are Anthropic sign-in/code mails that the Gmail API refuses to return to this task. They cannot be read, so they are not archived (RULES fact 2). Live threads: 17. See runs/2026-12-14.md note 1.",
   "runs": [
     {
       "date": "2026-08-29",
@@ -9,6 +10,13 @@
       "inbox_count": 143,
       "backlog_window": "2026/06/01-2026/07/01",
       "note": "First recorded run. Inbox 245 -> 143. Newest-first through 23 Aug plus the June window. 11 threads left from the sweep: 2 people waiting, 4 open actions, 5 trips ahead."
+    },
+    {
+      "date": "2026-12-14",
+      "archived": 78,
+      "inbox_count": 30,
+      "backlog_window": "2026/06/01-2026/07/01",
+      "note": "First run in 15 weeks; the task did not fire between 29 Aug and 14 Dec. Inbox 108 -> 30 (17 live + 13 unreadable Anthropic account mails). Read the whole visible inbox, 95 threads. June window empty, so the frontier advanced to 2026/09/13. Two bills went past due in the gap: VicRoads $242.46 (due 6 Dec) and ATO $6,464.70 (due 23 Nov) - both left in the inbox and pushed."
     }
   ]
 }
