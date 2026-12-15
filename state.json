@@ -1,7 +1,9 @@
 {
-  "frontier": "2026/06/01",
-  "frontier_note": "Backlog is drained older than this. Pre-March is 33 human conversations plus 2 self-sent notes - nothing archivable there. Frontier held on 2026-08-29: the June window (2026/06/01-2026/07/01) had 11 threads and all 11 were archivable, so it does not advance yet.",
-  "inbox_count": 143,
+  "frontier": null,
+  "frontier_note": "Backlog fully drained and the frontier retired on 2026-12-15. Nothing in the inbox is older than 2026-09-12, so the June window (2026/06/01-2026/07/01) and every window behind it came back empty - nothing archivable left there. The whole inbox now fits inside the 80-thread newest-first sweep, so there is no separate backlog window to read. Restore a frontier only if the inbox grows past 80 again.",
+  "inbox_count": 33,
+  "inbox_count_floor": 14,
+  "inbox_count_floor_note": "14 inbox threads are automated Anthropic account mails that search_threads and get_thread both refuse to return, so they cannot be read and RULES.md fact 2 forbids archiving them. inbox_count can never fall below 14 until the weekly review decides what to do. Read the flat-count alarm against 14, not 0: 33 means 19 live threads.",
   "runs": [
     {
       "date": "2026-08-29",
@@ -9,6 +11,13 @@
       "inbox_count": 143,
       "backlog_window": "2026/06/01-2026/07/01",
       "note": "First recorded run. Inbox 245 -> 143. Newest-first through 23 Aug plus the June window. 11 threads left from the sweep: 2 people waiting, 4 open actions, 5 trips ahead."
+    },
+    {
+      "date": "2026-12-15",
+      "archived": 20,
+      "inbox_count": 33,
+      "backlog_window": "none - whole inbox read in one pass",
+      "note": "First run in 15 weeks; the task did not fire between 29 Aug and 15 Dec. Inbox 53 -> 33. All 53 in scope (under the 80 cap), 39 readable and every one read, 14 unreadable and left. 19 live threads remain: 4 people waiting, 15 open actions. Miles cleared 143 -> 53 himself in the gap, so that fall is not evidence about the rules. No archived thread from the August run was found back in the inbox."
     }
   ]
 }
