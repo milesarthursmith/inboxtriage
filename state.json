@@ -1,7 +1,8 @@
 {
-  "frontier": "2026/06/01",
-  "frontier_note": "Backlog is drained older than this. Pre-March is 33 human conversations plus 2 self-sent notes - nothing archivable there. Frontier held on 2026-08-29: the June window (2026/06/01-2026/07/01) had 11 threads and all 11 were archivable, so it does not advance yet.",
-  "inbox_count": 143,
+  "frontier": "2026/08/19",
+  "frontier_note": "Backlog is drained older than this - verified, not assumed. On 2026-12-16 both the June window (2026/06/01-2026/07/01) and the whole of `in:inbox before:2026/08/19` returned zero threads: Miles cleared the old mail himself between the 08-29 and 12-16 runs. The frontier jumped from 2026/06/01 straight to the oldest thread still in the inbox rather than advancing one month, because every intermediate window is empty. There is no backlog window left to sweep - read the inbox only until mail accumulates behind the frontier again.",
+  "inbox_count": 35,
+  "inbox_count_note": "19 readable threads plus 16 automated Anthropic account e-mails that search_threads withholds from the API. Those 16 cannot be opened by get_thread, so RULES fact 2 forbids archiving them and they are pinned in the inbox. Counted because they are genuinely in the inbox; flagged because they make inbox_count look worse than the real action queue.",
   "runs": [
     {
       "date": "2026-08-29",
@@ -9,6 +10,13 @@
       "inbox_count": 143,
       "backlog_window": "2026/06/01-2026/07/01",
       "note": "First recorded run. Inbox 245 -> 143. Newest-first through 23 Aug plus the June window. 11 threads left from the sweep: 2 people waiting, 4 open actions, 5 trips ahead."
+    },
+    {
+      "date": "2026-12-16",
+      "archived": 43,
+      "inbox_count": 35,
+      "backlog_window": "2026/06/01-2026/07/01 (empty)",
+      "note": "First run in 15 weeks - the schedule did not fire between 08-29 and 12-16. Inbox 78 -> 35. Whole inbox read newest-first (62 readable threads, under the 80 cap). Backlog gone: June window and everything before 2026/08/19 returned zero threads, so the frontier advanced. 19 readable threads left: 4 people waiting (all drafted), 15 open actions. 16 threads left untouched because the API withholds automated Anthropic account mail and they cannot be read."
     }
   ]
 }
