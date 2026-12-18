@@ -1,7 +1,8 @@
 {
-  "frontier": "2026/06/01",
-  "frontier_note": "Backlog is drained older than this. Pre-March is 33 human conversations plus 2 self-sent notes - nothing archivable there. Frontier held on 2026-08-29: the June window (2026/06/01-2026/07/01) had 11 threads and all 11 were archivable, so it does not advance yet.",
-  "inbox_count": 143,
+  "frontier": "2026/07/01",
+  "frontier_note": "Backlog is drained older than this. Pre-March is 33 human conversations plus 2 self-sent notes - nothing archivable there. Advanced on 2026-12-18: the June window (2026/06/01-2026/07/01) came back with 0 threads. This run also swept 2026/07/01-2026/12/07 beyond the standard window - it held only 13 threads, 11 of them live - so the next window (July) will likely be empty too.",
+  "inbox_count": 39,
+  "inbox_count_note": "39 = 21 live threads + 18 Anthropic account e-mails (sign-in links and codes) that the Gmail tool refuses to return. They cannot be read, so under RULES fact 2 they cannot be archived: a floor of 18 on this number until that changes.",
   "runs": [
     {
       "date": "2026-08-29",
@@ -9,6 +10,13 @@
       "inbox_count": 143,
       "backlog_window": "2026/06/01-2026/07/01",
       "note": "First recorded run. Inbox 245 -> 143. Newest-first through 23 Aug plus the June window. 11 threads left from the sweep: 2 people waiting, 4 open actions, 5 trips ahead."
+    },
+    {
+      "date": "2026-12-18",
+      "archived": 83,
+      "inbox_count": 39,
+      "backlog_window": "2026/06/01-2026/07/01",
+      "note": "First run since 2026-08-29 - the task did not fire for ~16 weeks. Inbox 122 -> 39. Swept 2026-12-07 to 2026-12-18 (91 threads), the June window (0 threads), and the 2026/07/01-2026/12/07 gap (13 threads). Left 21: 5 people waiting, 16 open actions. Two genuinely overdue - $6,464.70 ATO assessment (due 23 Nov) and a failed VicRoads direct debit on rego 1WA1AR. search_threads resultCountEstimate reported 201 for every in:inbox query against a true count of 122 - do not trust that field."
     }
   ]
 }
