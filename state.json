@@ -1,7 +1,8 @@
 {
-  "frontier": "2026/06/01",
-  "frontier_note": "Backlog is drained older than this. Pre-March is 33 human conversations plus 2 self-sent notes - nothing archivable there. Frontier held on 2026-08-29: the June window (2026/06/01-2026/07/01) had 11 threads and all 11 were archivable, so it does not advance yet.",
-  "inbox_count": 143,
+  "frontier": "2026/10/01",
+  "frontier_note": "Backlog is drained older than this. Advanced from 2026/06/01 on 2026-12-24: the June window (2026/06/01-2026/07/01) returned zero inbox threads, and `in:inbox before:2026/10/01` returns exactly one thread (Pan After, a live human follow-up), so July, August and September are drained too. Nothing archivable remains before October.",
+  "inbox_count": 40,
+  "inbox_count_note": "40 threads. Only 19 are live and triaged; 21 cannot be read at all - 20 automated Anthropic account e-mails that the Gmail tool refuses to return in any view but THREAD_VIEW_IDS_ONLY, plus 1 withheld as SUSPICIOUS_CONTENT. RULES.md fact 2 leaves them, so 21 is an effective floor on this count until CORRECTIONS.md rules otherwise.",
   "runs": [
     {
       "date": "2026-08-29",
@@ -9,6 +10,13 @@
       "inbox_count": 143,
       "backlog_window": "2026/06/01-2026/07/01",
       "note": "First recorded run. Inbox 245 -> 143. Newest-first through 23 Aug plus the June window. 11 threads left from the sweep: 2 people waiting, 4 open actions, 5 trips ahead."
+    },
+    {
+      "date": "2026-12-24",
+      "archived": 32,
+      "inbox_count": 40,
+      "backlog_window": "2026/06/01-2026/07/01",
+      "note": "Inbox 71 -> 40. No run recorded for the preceding 4 months; Miles cleared ~72 himself in that gap. Whole inbox read (under the 80 cap). June window empty, so frontier advanced to 2026/10/01. 19 live threads left: 4 people waiting, 15 open actions - including $6,464.70 ATO overdue since 23 Nov and $242.46 VicRoads rego overdue since 6 Dec, neither surfaced while the task was not running. 21 further threads left because they are unreadable by the Gmail tool."
     }
   ]
 }
