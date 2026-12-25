@@ -1,0 +1,3 @@
+# Briefs are delivered to Miles and not durable state.
+# runs/YYYY-MM-DD.md is the record the weekly review reads.
+brief-*.html
