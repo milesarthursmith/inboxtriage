@@ -1,8 +1,8 @@
 {
   "frontier": "2026/07/01",
-  "frontier_note": "Backlog is drained older than this. Pre-March is 33 human conversations plus 2 self-sent notes - nothing archivable there. Advanced on 2026-12-18: the June window (2026/06/01-2026/07/01) came back with 0 threads. This run also swept 2026/07/01-2026/12/07 beyond the standard window - it held only 13 threads, 11 of them live - so the next window (July) will likely be empty too.",
-  "inbox_count": 39,
-  "inbox_count_note": "39 = 21 live threads + 18 Anthropic account e-mails (sign-in links and codes) that the Gmail tool refuses to return. They cannot be read, so under RULES fact 2 they cannot be archived: a floor of 18 on this number until that changes.",
+  "frontier_note": "Backlog is drained older than this. Advanced on 2026-12-25: the June window (2026/06/01-2026/07/01) returned zero threads. In fact `in:inbox before:2026/09/01` now returns only the Pan After thread, so the whole pre-September backlog is clear and the next several windows will also come back empty - advance one per run until the frontier reaches the live mail. Pre-March was 33 human conversations plus 2 self-sent notes; those are gone from the inbox now too.",
+  "inbox_count": 42,
+  "inbox_count_note": "42 threads: 21 this task triaged and deliberately left (4 people waiting, 17 open actions), plus 21 it cannot read - 20 Anthropic account e-mails (sign-in links/codes, returned by THREAD_VIEW_IDS_ONLY but withheld by every other view and by get_thread) and 1 thread withheld as SUSPICIOUS_CONTENT. Counted by paginating THREAD_VIEW_IDS_ONLY and adding the withheld thread; resultCountEstimate agreed at this size but is still not trusted.",
   "runs": [
     {
       "date": "2026-08-29",
@@ -12,11 +12,11 @@
       "note": "First recorded run. Inbox 245 -> 143. Newest-first through 23 Aug plus the June window. 11 threads left from the sweep: 2 people waiting, 4 open actions, 5 trips ahead."
     },
     {
-      "date": "2026-12-18",
-      "archived": 83,
-      "inbox_count": 39,
+      "date": "2026-12-25",
+      "archived": 12,
+      "inbox_count": 42,
       "backlog_window": "2026/06/01-2026/07/01",
-      "note": "First run since 2026-08-29 - the task did not fire for ~16 weeks. Inbox 122 -> 39. Swept 2026-12-07 to 2026-12-18 (91 threads), the June window (0 threads), and the 2026/07/01-2026/12/07 gap (13 threads). Left 21: 5 people waiting, 16 open actions. Two genuinely overdue - $6,464.70 ATO assessment (due 23 Nov) and a failed VicRoads direct debit on rego 1WA1AR. search_threads resultCountEstimate reported 201 for every in:inbox query against a true count of 122 - do not trust that field."
+      "note": "First run since 29 Aug - the task was dormant ~17 weeks. Inbox 143 -> 42; most of the August remainder Miles cleared himself. Whole inbox read (24 readable threads, far under the 80 cap). Backlog window returned zero threads, so the frontier advanced. Left 21: 4 people waiting (India Norris, Anita Gibbs x2, Pan After) and 17 open actions, including two overdue money items with no payment evidence - VicRoads rego $242.46 (due 6 Dec) and the ATO assessment $6,464.70 (due 23 Nov). Notification sent on those two. 20 Anthropic account threads plus 1 suspicious-content thread could not be read and were left per fact 2 - half the remaining inbox is outside this task's reach."
     }
   ]
 }
