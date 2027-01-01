@@ -1,7 +1,8 @@
 {
-  "frontier": "2026/06/01",
-  "frontier_note": "Backlog is drained older than this. Pre-March is 33 human conversations plus 2 self-sent notes - nothing archivable there. Frontier held on 2026-08-29: the June window (2026/06/01-2026/07/01) had 11 threads and all 11 were archivable, so it does not advance yet.",
-  "inbox_count": 143,
+  "frontier": "2026/11/01",
+  "frontier_note": "Backlog is drained older than this. Advanced from 2026/06/01 on 2027-01-01: the June window (2026/06/01-2026/07/01) returned zero inbox threads, and widening to before:2026/11/01 returned only Pan After and Freshworks, both deliberately kept as live items and neither archivable. Next window: 2026/11/01-2026/12/01.",
+  "inbox_count": 40,
+  "inbox_count_note": "40 threads, but only 18 are live. 21 are Anthropic account e-mails the Gmail tool withholds on every read path (get_thread returns messages: []), so read-it-or-leave-it forces them to stay; 1 more is withheld as SUSPICIOUS_CONTENT and is not retrievable at all. Read the live figure as 18 until those are cleared by hand. Count with THREAD_VIEW_IDS_ONLY - THREAD_VIEW_SUMMARY omits the withheld mail and under-counts by a third.",
   "runs": [
     {
       "date": "2026-08-29",
@@ -9,6 +10,14 @@
       "inbox_count": 143,
       "backlog_window": "2026/06/01-2026/07/01",
       "note": "First recorded run. Inbox 245 -> 143. Newest-first through 23 Aug plus the June window. 11 threads left from the sweep: 2 people waiting, 4 open actions, 5 trips ahead."
+    },
+    {
+      "date": "2027-01-01",
+      "archived": 20,
+      "inbox_count": 40,
+      "inbox_count_live": 18,
+      "backlog_window": "2026/06/01-2026/07/01 (empty; frontier advanced to 2026/11/01)",
+      "note": "First run since 2026-08-29, a four-month gap. Inbox 60 -> 40. All 37 readable threads opened. 18 left live: 4 people waiting (Pan After, India Norris, Anita Gibbs x2), 14 open actions. 9 close calls archived with reasons. All 11 threads left by the August sweep had been cleared by Miles and none returned, so no wrong archive is attributable to that run. The other 22 threads in the inbox are unreadable and were left for that reason, not judged."
     }
   ]
 }
